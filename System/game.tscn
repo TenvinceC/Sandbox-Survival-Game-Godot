@@ -31,6 +31,7 @@
 [ext_resource type="PackedScene" uid="uid://b28s5pwbopplq" path="res://Assets/Structures/table_medium.fbx" id="25_qhut8"]
 [ext_resource type="PackedScene" uid="uid://j32onqcojc85" path="res://Entities/Items/Food/lettuce.tscn" id="26_shayi"]
 [ext_resource type="PackedScene" uid="uid://dblueprint01" path="res://Entities/Static/StructurePlacement/blueprint.tscn" id="27_a0tds"]
+[ext_resource type="PackedScene" uid="uid://bi5o13e53ob25" path="res://Assets/chickencoopexp2.glb" id="32_wrxsn"]
 
 [sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_skr7w"]
 
@@ -290,6 +291,9 @@ max_value = 1.0
 allow_greater = true
 allow_lesser = true
 script = ExtResource("9_o73le")
+
+[node name="chickencoopexp2" parent="." unique_id=1634421039 instance=ExtResource("32_wrxsn")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -52.411415, 10.1, -28.687874)
 
 [connection signal="health_changed" from="Baseplate/Player" to="UI/HPBar" method="_on_player_health_changed"]
 [connection signal="timeout" from="Baseplate/Player/ChickenSpawner/SpawnTimer" to="Baseplate/Player/ChickenSpawner" method="_on_spawn_timer_timeout"]
