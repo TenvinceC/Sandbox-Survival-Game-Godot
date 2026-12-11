@@ -82,11 +82,11 @@ func _physics_process(delta: float) -> void:
 	if not is_on_floor():
 		velocity.y -= gravity * delta
 	else:
-		velocity.y = -0.1
+		velocity.y = -1
 		# --- JUMP INPUT ---
 		if Input.is_action_just_pressed("jump") and is_on_floor():
 			# Set Y velocity to jump strength
-			velocity.y = 8.0  # tweak this value for higher/lower jumps
+			velocity.y = 80.0  # tweak this value for higher/lower jumps
 
 	# --- MOVE ---
 	move_and_slide()
